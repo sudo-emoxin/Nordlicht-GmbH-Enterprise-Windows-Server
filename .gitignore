@@ -1,0 +1,9 @@
+evidence/Backup-Recovery/WindowsImageBackup/
+*.vhdx
+*.vhd
+*.vmdk
+*.iso
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

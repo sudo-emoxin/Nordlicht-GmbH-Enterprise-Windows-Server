@@ -1,0 +1,2 @@
+﻿"EnableSMB1Protocol","EnableSMB2Protocol","RequireSecuritySignature","EnableSecuritySignature","EncryptData","RejectUnencryptedAccess","EnableAuthenticateUserSharing","AuditSmb1Access"
+"False","True","True","True","False","True","False","False"

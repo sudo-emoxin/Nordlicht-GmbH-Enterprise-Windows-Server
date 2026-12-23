@@ -1,0 +1,5 @@
+﻿"Audit","Script","Status","Started","Finished","DurationSeconds","Details"
+"Active Directory Inventory","Get-ADInventory.ps1","SUCCESS","12/22/2026 2:28:51 PM","12/22/2026 2:28:55 PM","4.06","Script completed successfully."
+"File Server Inventory","Get-FileServerInventory.ps1","SUCCESS","12/22/2026 2:28:55 PM","12/22/2026 2:28:57 PM","2.02","Script completed successfully."
+"Backup Inventory","Get-BackupInventory.ps1","SUCCESS","12/22/2026 2:28:57 PM","12/22/2026 2:28:58 PM","1.01","Script completed successfully."
+"Server Health","Get-ServerHealth.ps1","SUCCESS","12/22/2026 2:28:58 PM","12/22/2026 2:29:00 PM","2.02","Script completed successfully."

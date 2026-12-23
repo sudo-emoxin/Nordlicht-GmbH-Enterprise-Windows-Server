@@ -1,0 +1,2 @@
+﻿"ComputerName","Domain","OperatingSystem","Version","BuildNumber","LastBootTime","UptimeDays","TotalMemoryGB","FreePhysicalMemoryGB","ReportTime"
+"NORD-DC01","nordlicht.test","Microsoft Windows Server 2025 Standard Evaluation","10.0.26100","26100","12/22/2026 2:05:30 PM","0.02","4","1.51","12/22/2026 2:28:59 PM"
