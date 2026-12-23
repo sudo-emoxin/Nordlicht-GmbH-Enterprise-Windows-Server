@@ -1,4 +1,3 @@
-﻿
 # Nordlicht GmbH – Enterprise Windows Server & Active Directory Infrastructure
 
 ## Project Overview
@@ -6,6 +5,18 @@
 A practical Windows Server 2025 infrastructure lab for a fictional company with approximately 50 employees across IT, HR, Finance, and Management.
 
 The project demonstrates the deployment, configuration, administration, security, backup, recovery, and maintenance of a small enterprise Windows Server environment.
+
+## Documentation
+
+The technical documentation is available in English and German:
+
+- [Infrastructure Design](docs/EN/Infrastructure-Design.md) | [Infrastrukturdesign](docs/DE/Infrastrukturdesign.md)
+- [Active Directory Design](docs/EN/Active-Directory-Design.md) | [Active-Directory-Design](docs/DE/Active-Directory-Design.md)
+- [DNS and DHCP Configuration](docs/EN/DNS-DHCP-Configuration.md) | [DNS- und DHCP-Konfiguration](docs/DE/DNS-DHCP-Konfiguration.md)
+- [Group Policy Security Baseline](docs/EN/Group-Policy-Security-Baseline.md) | [Gruppenrichtlinien-Sicherheitsbaseline](docs/DE/Gruppenrichtlinien-Sicherheitsbaseline.md)
+- [File Server and Access Control](docs/EN/File-Server-and-Access-Control.md) | [Dateiserver und Zugriffskontrolle](docs/DE/Dateiserver-und-Zugriffskontrolle.md)
+- [Backup and Recovery](docs/EN/Backup-and-Recovery.md) | [Sicherung und Wiederherstellung](docs/DE/Sicherung-und-Wiederherstellung.md)
+- [PowerShell Automation and Maintenance](docs/EN/PowerShell-Automation-and-Maintenance.md) | [PowerShell-Automatisierung und Wartung](docs/DE/PowerShell-Automatisierung-und-Wartung.md)
 
 ## Infrastructure
 
@@ -77,7 +88,9 @@ The backup set was copied to the project evidence directory and its files were S
 
 The current backup is stored on the same physical host. An independent backup destination remains planned.
 
-## Pending Validation
+## Pending Client-Side Validation
+
+The following tests were not performed because the lab currently has no separate domain-capable Windows client connected to the isolated network:
 
 - DHCP client lease
 - Domain join
@@ -85,11 +98,19 @@ The current backup is stored on the same physical host. An independent backup de
 - SMB access and department isolation
 - End-to-end client testing
 
+These are documented limitations and possible future extensions; they are not represented as completed tests.
+
 ## Lab Limitations
 
 This is an isolated Host-only lab. The Domain Controller and File Server share one Windows Server instance. This is a lab configuration, not a production recommendation.
 
 Windows Server Update validation is also limited by the isolated network configuration.
+
+## Project Status
+
+The defined server-side implementation, configuration, security baseline, backup and recovery demonstration, PowerShell automation, evidence collection, bilingual documentation, and GitHub publication are complete.
+
+Client-side validation and an independent backup destination remain explicitly documented as limitations and optional future extensions.
 
 ## Project Objective
 
@@ -106,6 +127,18 @@ Demonstrate practical skills relevant to the German vocational training program:
 Eine praktische Windows-Server-2025-Laborumgebung für ein fiktives Unternehmen mit ungefähr 50 Mitarbeitern in den Bereichen IT, Personalwesen, Finanzen und Geschäftsleitung.
 
 Das Projekt demonstriert die Bereitstellung, Konfiguration, Administration, Absicherung, Datensicherung, Wiederherstellung und Wartung einer kleinen Unternehmensinfrastruktur auf Basis von Windows Server.
+
+## Dokumentation
+
+Die technische Dokumentation ist auf Englisch und Deutsch verfügbar:
+
+- [Infrastrukturdesign](Infrastrukturdesign.md) | [Infrastructure Design](../EN/Infrastructure-Design.md)
+- [Active-Directory-Design](Active-Directory-Design.md) | [Active Directory Design](../EN/Active-Directory-Design.md)
+- [DNS- und DHCP-Konfiguration](DNS-DHCP-Konfiguration.md) | [DNS and DHCP Configuration](../EN/DNS-DHCP-Configuration.md)
+- [Gruppenrichtlinien-Sicherheitsbaseline](Gruppenrichtlinien-Sicherheitsbaseline.md) | [Group Policy Security Baseline](../EN/Group-Policy-Security-Baseline.md)
+- [Dateiserver und Zugriffskontrolle](Dateiserver-und-Zugriffskontrolle.md) | [File Server and Access Control](../EN/File-Server-and-Access-Control.md)
+- [Sicherung und Wiederherstellung](Sicherung-und-Wiederherstellung.md) | [Backup and Recovery](../EN/Backup-and-Recovery.md)
+- [PowerShell-Automatisierung und Wartung](PowerShell-Automatisierung-und-Wartung.md) | [PowerShell Automation and Maintenance](../EN/PowerShell-Automation-and-Maintenance.md)
 
 ## Infrastruktur
 
@@ -177,7 +210,9 @@ Der Backup-Satz wurde in das Projektverzeichnis für Nachweise kopiert und seine
 
 Das aktuelle Backup befindet sich auf demselben physischen Host. Ein unabhängiges Backup-Ziel ist noch geplant.
 
-## Ausstehende Tests
+## Ausstehende clientseitige Validierung
+
+Die folgenden Tests wurden nicht durchgeführt, da die Laborumgebung derzeit keinen separaten, domänenfähigen Windows-Client im isolierten Netzwerk enthält:
 
 - DHCP-Client-Lease
 - Domänenbeitritt
@@ -185,11 +220,19 @@ Das aktuelle Backup befindet sich auf demselben physischen Host. Ein unabhängig
 - SMB-Zugriff und Abteilungsisolation
 - End-to-End-Clienttests
 
+Diese Punkte sind als Einschränkungen und mögliche zukünftige Erweiterungen dokumentiert und werden nicht als abgeschlossene Tests dargestellt.
+
 ## Einschränkungen der Laborumgebung
 
 Es handelt sich um eine isolierte Host-only-Laborumgebung. Domain Controller und File Server laufen auf derselben Windows-Server-Instanz. Dies ist eine Laborentscheidung und keine Empfehlung für den Produktivbetrieb.
 
 Auch die Überprüfung von Windows-Server-Updates ist aufgrund der isolierten Netzwerkkonfiguration eingeschränkt.
+
+## Projektstatus
+
+Die definierte serverseitige Implementierung, Konfiguration, Sicherheitsbaseline, Backup- und Wiederherstellungsdemonstration, PowerShell-Automatisierung, Evidence-Sammlung, zweisprachige Dokumentation und Veröffentlichung auf GitHub sind abgeschlossen.
+
+Clientseitige Validierung und ein unabhängiges Backup-Ziel bleiben ausdrücklich dokumentierte Einschränkungen und optionale zukünftige Erweiterungen.
 
 ## Projektziel
 
