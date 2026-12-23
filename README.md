@@ -132,13 +132,13 @@ Das Projekt demonstriert die Bereitstellung, Konfiguration, Administration, Absi
 
 Die technische Dokumentation ist auf Englisch und Deutsch verfügbar:
 
-- [Infrastrukturdesign](docs/DE/Infrastrukturdesign.md) | [Infrastructure Design](../EN/Infrastructure-Design.md)
-- [Active-Directory-Design](docs/DE/Active-Directory-Design.md) | [Active Directory Design](../EN/Active-Directory-Design.md)
-- [DNS- und DHCP-Konfiguration](docs/DE/DNS-DHCP-Konfiguration.md) | [DNS and DHCP Configuration](../EN/DNS-DHCP-Configuration.md)
-- [Gruppenrichtlinien-Sicherheitsbaseline](docs/DE/Gruppenrichtlinien-Sicherheitsbaseline.md) | [Group Policy Security Baseline](../EN/Group-Policy-Security-Baseline.md)
-- [Dateiserver und Zugriffskontrolle](docs/DE/Dateiserver-und-Zugriffskontrolle.md) | [File Server and Access Control](../EN/File-Server-and-Access-Control.md)
-- [Sicherung und Wiederherstellung](docs/DE/Sicherung-und-Wiederherstellung.md) | [Backup and Recovery](../EN/Backup-and-Recovery.md)
-- [PowerShell-Automatisierung und Wartung](docs/DE/PowerShell-Automatisierung-und-Wartung.md) | [PowerShell Automation and Maintenance](../EN/PowerShell-Automation-and-Maintenance.md)
+- [Infrastrukturdesign](docs/DE/Infrastrukturdesign.md) | [Infrastructure Design](docs/EN/Infrastructure-Design.md)
+- [Active-Directory-Design](docs/DE/Active-Directory-Design.md) | [Active Directory Design](docs/EN/Active-Directory-Design.md)
+- [DNS- und DHCP-Konfiguration](docs/DE/DNS-DHCP-Konfiguration.md) | [DNS and DHCP Configuration](docs/EN/DNS-DHCP-Configuration.md)
+- [Gruppenrichtlinien-Sicherheitsbaseline](docs/DE/Gruppenrichtlinien-Sicherheitsbaseline.md) | [Group Policy Security Baseline](docs/EN/Group-Policy-Security-Baseline.md)
+- [Dateiserver und Zugriffskontrolle](docs/DE/Dateiserver-und-Zugriffskontrolle.md) | [File Server and Access Control](docs/EN/File-Server-and-Access-Control.md)
+- [Sicherung und Wiederherstellung](docs/DE/Sicherung-und-Wiederherstellung.md) | [Backup and Recovery](docs/EN/Backup-and-Recovery.md)
+- [PowerShell-Automatisierung und Wartung](docs/DE/PowerShell-Automatisierung-und-Wartung.md) | [PowerShell Automation and Maintenance](docs/EN/PowerShell-Automation-and-Maintenance.md)
 
 ## Infrastruktur
 
